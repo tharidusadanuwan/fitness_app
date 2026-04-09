@@ -1,0 +1,219 @@
+.trainer-layout-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background: #f3f4f6;
+  overflow-x: hidden;
+}
+
+/* Sidebar */
+.trainer-sidebar-container {
+  width: 18rem;
+  background: linear-gradient(to bottom, #1e3a8a, #2563eb, #1e40af);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  position: relative;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3);
+}
+
+.trainer-sidebar-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid rgba(59, 130, 246, 0.4);
+  background: rgba(37, 99, 235, 0.3);
+}
+
+.trainer-sidebar-header-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.trainer-sidebar-icon-box {
+  background: linear-gradient(to bottom right, #3b82f6, #60a5fa);
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 10px rgba(59, 130, 246, 0.4);
+}
+
+.trainer-sidebar-main-icon {
+  width: 1.75rem;
+  height: 1.75rem;
+  color: white;
+}
+
+.trainer-sidebar-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: white;
+}
+
+.trainer-sidebar-subtitle {
+  font-size: 0.75rem;
+  color: #bfdbfe;
+}
+
+/* Sidebar Links */
+.trainer-sidebar-nav {
+  margin-top: 1.5rem;
+  padding: 0 0.75rem;
+  flex: 1;
+}
+
+.trainer-sidebar-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.trainer-sidebar-link {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border-radius: 0.75rem;
+  font-weight: 500;
+  color: #93c5fd;
+  background: transparent;
+  border: none;
+  text-align: left;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.trainer-sidebar-link:hover {
+  background: rgba(59, 130, 246, 0.4);
+  color: #fff;
+  transform: scale(1.03);
+}
+
+.trainer-sidebar-link.active {
+  background: linear-gradient(to right, #3b82f6, #2563eb);
+  color: white;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+  transform: scale(1.05);
+}
+
+.trainer-sidebar-link-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-right: 0.75rem;
+}
+
+.pulse {
+  animation: pulseAnim 1.5s infinite;
+}
+
+@keyframes pulseAnim {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.1); opacity: 0.8; }
+}
+
+/* Sidebar Logout */
+.trainer-sidebar-logout {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(59, 130, 246, 0.4);
+}
+
+.trainer-sidebar-logout-btn {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border-radius: 0.75rem;
+  background: transparent;
+  color: #fca5a5;
+  border: none;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.trainer-sidebar-logout-btn:hover {
+  background: rgba(185, 28, 28, 0.3);
+  color: #fecaca;
+  transform: scale(1.03);
+}
+
+/* Sidebar Footer */
+.trainer-sidebar-footer {
+  padding: 1.5rem;
+  border-top: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.trainer-sidebar-footer-box {
+  background: rgba(30, 58, 138, 0.5);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  text-align: center;
+}
+
+.trainer-sidebar-footer-box p {
+  font-size: 0.75rem;
+  color: #bfdbfe;
+  line-height: 1.2rem;
+}
+
+.trainer-sidebar-footer-box span {
+  color: #3b82f6;
+  font-weight: 600;
+}
+
+/* Main Content */
+.trainer-main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  background: #f9fafb;
+  min-height: 100vh;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.trainer-dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.trainer-dashboard-header h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.trainer-dashboard-header-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-back-home {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  background-color: #3b82f6;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-back-home:hover {
+  background-color: #2563eb;
+}
+
+.trainer-dashboard-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}

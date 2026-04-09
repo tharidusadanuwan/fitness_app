@@ -1,0 +1,181 @@
+
+
+/* ================================
+   📊 Stats Cards
+   ================================ */
+
+.stats-card {
+  background: white;
+  border-radius: 1rem;
+  width: 100%;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border-left: 5px solid transparent;
+}
+
+.stats-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.stats-card.blue { border-color: #3b82f6; }
+.stats-card.green { border-color: #10b981; }
+.stats-card.purple { border-color: #8b5cf6; }
+.stats-card.orange { border-color: #f97316; }
+
+/* ================================
+   🔍 Tables
+   ================================ */
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.admin-table thead {
+  background: #f9fafb;
+  color: #6b7280;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.admin-table th,
+.admin-table td {
+  text-align: left;
+  padding: 0.9rem 1.25rem;
+}
+
+.admin-table tbody tr:hover {
+  background: #f3f4f6;
+  transition: background 0.2s ease;
+}
+
+/* ================================
+   🪟 Modal
+   ================================ */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.modal-box {
+  background: white;
+  border-radius: 1rem;
+  padding: 2rem;
+  width: 90%;
+  max-width: 480px;
+  animation: popIn 0.3s ease;
+}
+
+@keyframes popIn {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* ================================
+   🧾 Form Elements
+   ================================ */
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+select {
+  width: 100%;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  outline: none;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.3);
+}
+
+/* ================================
+   🔘 Buttons
+   ================================ */
+
+.btn-primary {
+  background-color: #8b5cf6;
+  color: white;
+  padding: 0.6rem 1.25rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-primary:hover { background-color: #7c3aed; }
+
+.btn-secondary {
+  background-color: rgb(255, 0, 0);
+  color: #ffffff;
+  border: 1px solid rgb(255, 0, 0);
+}
+
+.btn-secondary:hover { background-color: #8a0000; }
+
+.bg-blue {
+  background-color: rgb(0, 102, 255);
+  color: #ffffff;
+  border: 1px solid rgb(0, 102, 255);
+}
+
+.bg-blue:hover { background-color: #000e8a; }
+
+
+.user-table {
+  width: 100%;              /* Table takes full width */
+  border-collapse: collapse; /* Removes gaps between cells */
+  table-layout: auto;       /* Auto adjusts column widths */
+}
+
+.user-table th,
+.user-table td {
+  text-align: left;
+  padding: 0.75rem 1rem;    /* Adjust padding to your liking */
+  font-size: 0.875rem;      /* Slightly smaller font like before */
+  color: #1f2937;           /* Dark gray text */
+}
+
+.user-table thead {
+  background-color: #f9fafb;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: #6b7280;           /* Tailwind gray-500 */
+}
+
+.user-table tbody tr:hover {
+  background-color: #f3f4f6; /* Tailwind gray-50 */
+  transition: background 0.2s ease;
+}
+
+
+
+
+/* ================================
+   ⚡ Animations & Utilities
+   ================================ */
+
+.fade-in {
+  animation: fadeIn 0.4s ease both;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
